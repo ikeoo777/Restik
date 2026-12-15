@@ -1,3 +1,3 @@
 import telebot
-bot = telebot.Telebot('8759217728:AAGrqFTNSWRIEsYZPmVHqCUmNh_iId04FrI')
-bot.polling
+bot = telebot.TeleBot('8759217728:AAGrqFTNSWRIEsYZPmVHqCUmNh_iId04FrI')
+bot.polling()
