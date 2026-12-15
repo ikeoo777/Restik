@@ -1,1 +1,1 @@
-\<code\>pytelegrambotapi\</code\>
+pytelegrambotapi
